@@ -1,0 +1,4 @@
+customer_segment,total_orders,returned_orders,return_rate
+Loyal,859,172,20.023282887077997
+New,1324,301,22.734138972809667
+Regular,689,169,24.528301886792452
